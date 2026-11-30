@@ -74,6 +74,8 @@ iPhone 用的「待辦 / 筆記 / 行程」三合一小工具。打開後有三�
 
 ## 1. 部署（擇一，都免費）
 
+> 給不熟 GitHub 和 Cloudflare 的人：[`setup.html`](setup.html) 是一步一步的圖文教學（部署後在 `你的網址/setup.html`），從 Fork、部署到 Cloudflare、加到 iPhone 主畫面，到連接 Folio、Mothership、行事曆都有。
+
 App 是純靜態檔案，不需要建置步驟，把整個資料夾放上任何 HTTPS 靜態主機即可。
 
 - **Cloudflare Pages**（推薦，私人 repo 也免費）：Workers & Pages → Create → Pages → 連結這個 GitHub repo → Build command 留空、Output directory 填 `/` → 部署。
